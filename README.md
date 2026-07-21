@@ -351,7 +351,7 @@ My projects frequently combine:
 
 <div align="center">
 
-# 🌈 `TRANSMISSION FROM THE SIGNAL AGE` 🌈
+# `TRANSMISSION FROM THE SIGNAL AGE` 
 
 ## [ANESTHESIA FOR THE SIGNAL AGE](https://zazieproductions.bandcamp.com/album/anesthesia-for-the-signal-age)
 
