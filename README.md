@@ -7,7 +7,15 @@
 
 <br>
 
-[![ENTER NETWORK](https://img.shields.io/badge/%3E_ENTER_ZAZIE_NETWORK-111111?style=for-the-badge&logo=linktree&logoColor=8B5CF6&labelColor=050505)](https://linktr.ee/zazieproductions)
+[![Linktree](https://img.shields.io/badge/%3E_ENTER_ZAZIE_NETWORK-080808?style=for-the-badge&logo=linktree&logoColor=43E55E)](https://linktr.ee/zazieproductions)
+
+<br>
+
+[![Spotify](https://img.shields.io/badge/Spotify-101010?style=flat-square&logo=spotify&logoColor=1ED760)](https://open.spotify.com/artist/4UOgvZEOo7xBhFBjJvlMm0?si=Jd2bS3_RT0WSi72DxuhKKQ)
+[![Apple Music](https://img.shields.io/badge/Apple_Music-101010?style=flat-square&logo=applemusic&logoColor=FA243C)](https://music.apple.com/us/artist/zazie-productions/1623719351)
+[![YouTube](https://img.shields.io/badge/YouTube-101010?style=flat-square&logo=youtube&logoColor=FF0000)](https://youtube.com/@zazieproductions?si=-qbLpGTbh2HYoo_S)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-101010?style=flat-square&logo=linkedin-white&logoColor=0A66C2)](https://www.linkedin.com/in/zazie-kanwar-torge-3b8a98373/)
+[![Pinterest](https://img.shields.io/badge/Pinterest-101010?style=flat-square&logo=pinterest&logoColor=E60023)](https://pin.it/67ddDalFx)
 
 <br>
 
@@ -21,7 +29,7 @@
 
 <pre>
 ╔══════════════════════════════════════════════════════════════╗
-║ ZAZIE_OS // TRANSMISSION NODE                               ║
+║ ZAZIE_OS :: TRANSMISSION NODE                               ║
 ╠══════════════════════════════════════════════════════════════╣
 ║ SIGNAL ............ DETECTED                                ║
 ║ ARCHIVE ........... OPEN                                    ║
@@ -70,7 +78,7 @@ It is a medium capable of **performing, hallucinating, malfunctioning, generatin
 [03] BUREAUCRATIC
 [04] UNSTABLE
 [05] RITUALISTIC
-[06] ACCIDENTALLY SENTIENT
+[06] ACCIDENTALLY_SENTIENT
 </pre>
 
 > Interfaces should feel as though they were recovered from an institution that no longer officially exists.
@@ -165,7 +173,7 @@ PARTICLE_SYSTEMS      NONLINEAR_INTERACTION
 
 ### [Open repository](https://github.com/zazieproductions/vortex-av-engine)
 
-> `AUDIO-REACTIVE WEBGL INSTRUMENT / REAL-TIME AV ENVIRONMENT`
+> `AUDIO_REACTIVE_WEBGL_INSTRUMENT :: REAL_TIME_AV_ENVIRONMENT`
 
 VORTEX maps live frequency analysis onto deforming geometry, particle systems, waveform displays, and a speculative modular interface.
 
@@ -183,7 +191,7 @@ It exists somewhere between a **visual synthesizer**, **scientific instrument**,
 
 ### [Open repository](https://github.com/zazieproductions/Contrapuntal-Academic-Nonsense-Engine)
 
-> `PROCEDURAL PUBLISHING SYSTEM / FICTIONAL MUSIC SCHOLARSHIP`
+> `PROCEDURAL_PUBLISHING_SYSTEM :: FICTIONAL_MUSIC_SCHOLARSHIP`
 
 Inspired by automatic-paper generators, institutional language, and the strange authority of academic formatting, this engine produces invented music-theory papers through seeded grammar systems.
 
@@ -192,7 +200,7 @@ ABSTRACTS ............. GENERATED
 CITATIONS ............. FABRICATED
 DIAGRAMS .............. PROCEDURAL
 TERMINOLOGY ........... UNSTABLE
-DOCUMENT AUTHORITY .... SIMULATED
+DOCUMENT_AUTHORITY .... SIMULATED
 </pre>
 
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-151E2A?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=050505)
@@ -207,7 +215,7 @@ DOCUMENT AUTHORITY .... SIMULATED
 
 ### [Open repository](https://github.com/zazieproductions/interference-archive)
 
-> `GEN-AUDIOVISUAL HORROR INSTRUMENT / RECOVERED TRANSMISSION TERMINAL`
+> `GENERATIVE_AV_HORROR_INSTRUMENT :: RECOVERED_TRANSMISSION_TERMINAL`
 
 INTERFERENCE ARCHIVE produces evolving audio, corrupted visual signals, anomaly reports, fictional records, and unstable transmissions through a late-1990s archival interface.
 
@@ -215,7 +223,7 @@ It is part browser artwork, part invented media archaeology, and part machine at
 
 <div align="center">
 
-[![ENTER LIVE ARCHIVE](https://img.shields.io/badge/%3E_ENTER_LIVE_ARCHIVE-32151C?style=for-the-badge&labelColor=050505)](https://zazieproductions.github.io/interference-archive/)
+[![Enter Live Archive](https://img.shields.io/badge/%3E_ENTER_LIVE_ARCHIVE-32151C?style=for-the-badge&labelColor=050505)](https://zazieproductions.github.io/interference-archive/)
 
 </div>
 
@@ -231,7 +239,7 @@ It is part browser artwork, part invented media archaeology, and part machine at
 
 ### [Open repository](https://github.com/zazieproductions/void-oculus)
 
-> `INFINITE SPATIAL INTERFACE / NONLINEAR KNOWLEDGE SYSTEM`
+> `INFINITE_SPATIAL_INTERFACE :: NONLINEAR_KNOWLEDGE_SYSTEM`
 
 VOID//OCULUS combines draggable information architecture, live node connections, data visualization, and generative interface systems inside an open visual canvas.
 
@@ -246,7 +254,7 @@ A MUTATING NERVOUS SYSTEM
 
 <div align="center">
 
-[![ENTER THE OCULUS](https://img.shields.io/badge/%3E_ENTER_THE_OCULUS-1A1733?style=for-the-badge&labelColor=050505)](https://zazieproductions.github.io/void-oculus/)
+[![Enter the Oculus](https://img.shields.io/badge/%3E_ENTER_THE_OCULUS-1A1733?style=for-the-badge&labelColor=050505)](https://zazieproductions.github.io/void-oculus/)
 
 </div>
 
@@ -262,7 +270,7 @@ A MUTATING NERVOUS SYSTEM
 
 ### [Open repository](https://github.com/zazieproductions/interactive-harsh-noise-generator)
 
-> `BROWSER INSTRUMENT / HARSH NOISE WALL CONSTRUCTION SYSTEM`
+> `BROWSER_INSTRUMENT :: HARSH_NOISE_WALL_CONSTRUCTION_SYSTEM`
 
 A real-time sound environment for layering noise, distortion, filtering, density, modulation, and recording directly in the browser.
 
@@ -280,7 +288,7 @@ The project turns the browser into an immediate experimental performance instrum
 
 ### [Open repository](https://github.com/zazieproductions/SYNTHESIS-SIGNAL)
 
-> `AUDIOVISUAL SIGNAL LABORATORY / UPLOADED SOUND ANALYSIS`
+> `AUDIOVISUAL_SIGNAL_LABORATORY :: UPLOADED_SOUND_ANALYSIS`
 
 SYNTHESIS SIGNAL transforms audio into FFT-driven geometry, particle-field modulation, spectral displays, and real-time oscilloscope rendering.
 
@@ -386,7 +394,9 @@ My projects frequently combine:
 
 <br><br>
 
-[![LISTEN ON BANDCAMP](https://img.shields.io/badge/%3E_PLAY_ALBUM_ON_BANDCAMP-10251F?style=for-the-badge&logo=bandcamp&logoColor=58C4C7&labelColor=050505)](https://zazieproductions.bandcamp.com/album/anesthesia-for-the-signal-age)
+[![Bandcamp](https://img.shields.io/badge/%3E_PLAY_ON_BANDCAMP-080808?style=for-the-badge&logo=bandcamp&logoColor=1DA0C3)](https://zazieproductions.bandcamp.com/album/anesthesia-for-the-signal-age)
+[![Spotify](https://img.shields.io/badge/%3E_STREAM_ON_SPOTIFY-080808?style=for-the-badge&logo=spotify&logoColor=1ED760)](https://open.spotify.com/artist/4UOgvZEOo7xBhFBjJvlMm0?si=Jd2bS3_RT0WSi72DxuhKKQ)
+[![Apple Music](https://img.shields.io/badge/%3E_LISTEN_ON_APPLE_MUSIC-080808?style=for-the-badge&logo=applemusic&logoColor=FA243C)](https://music.apple.com/us/artist/zazie-productions/1623719351)
 
 <br>
 
@@ -406,15 +416,28 @@ THE ANESTHETIZED PRESENT
 
 ## `// EXTERNAL_PORTALS`
 
-[![LINKTREE](https://img.shields.io/badge/%3E_ALL_LINKS-10251F?style=for-the-badge&logo=linktree&logoColor=43E55E&labelColor=050505)](https://linktr.ee/zazieproductions)
-[![BANDCAMP](https://img.shields.io/badge/%3E_MUSIC-10272A?style=for-the-badge&logo=bandcamp&logoColor=58C4C7&labelColor=050505)](https://zazieproductions.bandcamp.com)
-[![ITCH.IO](https://img.shields.io/badge/%3E_INTERACTIVE_WORKS-32151C?style=for-the-badge&logo=itchdotio&logoColor=FA5C5C&labelColor=050505)](https://zazieproductions.itch.io)
+### `AUDIO_TRANSMISSIONS`
 
-<br>
+[![Spotify](https://img.shields.io/badge/Spotify-101010?style=for-the-badge&logo=spotify&logoColor=1ED760)](https://open.spotify.com/artist/4UOgvZEOo7xBhFBjJvlMm0?si=Jd2bS3_RT0WSi72DxuhKKQ)
+[![Apple Music](https://img.shields.io/badge/Apple_Music-101010?style=for-the-badge&logo=applemusic&logoColor=FA243C)](https://music.apple.com/us/artist/zazie-productions/1623719351)
+[![Bandcamp](https://img.shields.io/badge/Bandcamp-101010?style=for-the-badge&logo=bandcamp&logoColor=1DA0C3)](https://zazieproductions.bandcamp.com)
 
-[![FILM SCORING REEL](https://img.shields.io/badge/FILM_SCORING_REEL-1A1733?style=flat-square&labelColor=050505)](https://play.reelcrafter.com/xUXGBP_5Sui1_2ve23fyLg)
-[![INSTAGRAM](https://img.shields.io/badge/INSTAGRAM-32151C?style=flat-square&logo=instagram&logoColor=E05A87&labelColor=050505)](https://www.instagram.com/zazieproductionsofficial)
-[![COMPLETE NETWORK](https://img.shields.io/badge/COMPLETE_NETWORK-10251F?style=flat-square&labelColor=050505)](https://linktr.ee/zazieproductions)
+<br><br>
+
+### `VISUAL_ARCHIVES_AND_NETWORKS`
+
+[![YouTube](https://img.shields.io/badge/YouTube-101010?style=for-the-badge&logo=youtube&logoColor=FF0000)](https://youtube.com/@zazieproductions?si=-qbLpGTbh2HYoo_S)
+[![Instagram](https://img.shields.io/badge/Instagram-101010?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/zazieproductionsofficial)
+[![Pinterest](https://img.shields.io/badge/Pinterest-101010?style=for-the-badge&logo=pinterest&logoColor=E60023)](https://pin.it/67ddDalFx)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-101010?style=for-the-badge&logo=linkedin-white&logoColor=0A66C2)](https://www.linkedin.com/in/zazie-kanwar-torge-3b8a98373/)
+
+<br><br>
+
+### `PROJECT_PORTALS`
+
+[![Linktree](https://img.shields.io/badge/All_Links-101010?style=for-the-badge&logo=linktree&logoColor=43E55E)](https://linktr.ee/zazieproductions)
+[![Itch.io](https://img.shields.io/badge/Interactive_Works-101010?style=for-the-badge&logo=itchdotio&logoColor=FA5C5C)](https://zazieproductions.itch.io)
+[![Film Scoring Reel](https://img.shields.io/badge/Film_Scoring_Reel-101010?style=for-the-badge&logo=applemusic&logoColor=8B5CF6)](https://play.reelcrafter.com/xUXGBP_5Sui1_2ve23fyLg)
 
 <br><br>
 
