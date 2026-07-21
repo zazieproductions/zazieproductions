@@ -1,84 +1,128 @@
+<div align="center">
+
 # ZAZIE PRODUCTIONS
 
 ### Experimental software for unstable signals, fictional systems, and impossible instruments.
 
-I’m a multidisciplinary artist, composer, and creative technologist building browser-based instruments, audiovisual systems, generative interfaces, and conceptual software.
+**Creative technology · Audiovisual systems · Browser instruments · Speculative interfaces**
 
-My projects explore the places where **sound art, interaction design, procedural systems, digital folklore, speculative technology, and dysfunctional machinery** begin to overlap.
+<br>
 
-Rather than treating software only as a tool, I approach it as a medium: something that can perform, hallucinate, malfunction, generate documents, produce noise, organize fictional knowledge, and suggest technologies from timelines that never existed.
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ZAZIE_PRODUCTIONS-000000?style=for-the-badge)](https://linktr.ee/zazieproductions)
+[![Music](https://img.shields.io/badge/MUSIC_%26_SOUND-BANDCAMP-333333?style=for-the-badge)](https://zazieproductions.bandcamp.com)
+[![Digital Works](https://img.shields.io/badge/INTERACTIVE_WORKS-ITCH.IO-333333?style=for-the-badge)](https://zazieproductions.itch.io)
 
----
-
-## SELECTED SYSTEMS
-
-### [VORTEX AV ENGINE](https://github.com/zazieproductions/vortex-av-engine)
-
-**Audio-reactive WebGL instrument and real-time audiovisual environment.**
-
-VORTEX maps live frequency analysis onto deforming geometry, particle systems, waveform displays, and a speculative modular interface. It functions somewhere between a visual synthesizer, scientific instrument, and fictional control surface.
-
-`Three.js` · `Web Audio API` · `FFT Analysis` · `WebGL` · `Procedural Animation`
+</div>
 
 ---
 
-### [CONTRAPUNTAL ACADEMIC NONSENSE ENGINE](https://github.com/zazieproductions/Contrapuntal-Academic-Nonsense-Engine)
+## `ABOUT THE PRACTICE`
 
-**A procedural generator for fictional music scholarship.**
+I’m a multidisciplinary artist, composer, and creative technologist building **browser-based instruments, audiovisual systems, generative interfaces, and conceptual software**.
 
-Inspired by automatic-paper generators, institutional language, and the strange authority of academic formatting, this system produces invented music-theory papers, analytical diagrams, citations, terminology, and speculative documents through seeded grammar systems.
+My projects occupy the unstable territory between:
 
-`TypeScript` · `Procedural Text` · `Music Theory` · `Digital Humanities` · `Generative Satire`
+`SOUND ART` · `INTERACTION DESIGN` · `PROCEDURAL SYSTEMS` · `DIGITAL FOLKLORE` · `SPECULATIVE TECHNOLOGY`
+
+Rather than treating software only as a tool, I approach it as a medium: something that can **perform, hallucinate, malfunction, generate documents, produce noise, organize fictional knowledge, and suggest technologies from timelines that never existed.**
+
+> I am especially interested in technology that feels  
+> **overbuilt, haunted, bureaucratic, unstable, ritualistic, or accidentally sentient.**
 
 ---
 
-### [INTERFERENCE ARCHIVE](https://github.com/zazieproductions/interference-archive)
+# SELECTED SYSTEMS
 
-**An interactive artwork disguised as a recovered transmission terminal.**
+## `ZA/AV-001` — [VORTEX AV ENGINE](https://github.com/zazieproductions/vortex-av-engine)
 
-INTERFERENCE ARCHIVE generates evolving audio, corrupted visual signals, anomaly reports, fictional records, and unstable transmissions through a late-1990s archival interface.
+### Audio-reactive WebGL instrument and real-time audiovisual environment
+
+VORTEX maps live frequency analysis onto deforming geometry, particle systems, waveform displays, and a speculative modular interface.
+
+It exists somewhere between a **visual synthesizer, scientific instrument, and fictional control surface**.
+
+`THREE.JS` · `WEB AUDIO API` · `FFT ANALYSIS` · `WEBGL` · `PROCEDURAL ANIMATION`
+
+---
+
+## `ZA/ENGINE-001` — [CONTRAPUNTAL ACADEMIC NONSENSE ENGINE](https://github.com/zazieproductions/Contrapuntal-Academic-Nonsense-Engine)
+
+### Procedural publishing system for fictional music scholarship
+
+Inspired by automatic-paper generators, institutional language, and the strange authority of academic formatting, this engine produces invented music-theory papers through seeded grammar systems.
+
+Generated elements include:
+
+`ANALYTICAL DIAGRAMS` · `CITATIONS` · `TERMINOLOGY` · `ABSTRACTS` · `SPECULATIVE DOCUMENTS`
+
+Built with `TypeScript`, procedural text systems, music theory, digital humanities, and generative satire.
+
+---
+
+## `ZA/ARCHIVE-001` — [INTERFERENCE ARCHIVE](https://github.com/zazieproductions/interference-archive)
+
+### Generative audiovisual horror instrument disguised as a recovered transmission terminal
+
+INTERFERENCE ARCHIVE produces evolving audio, corrupted visual signals, anomaly reports, fictional records, and unstable transmissions through a late-1990s archival interface.
 
 It is part browser artwork, part invented media archaeology, and part machine attempting to document something it cannot understand.
 
-`JavaScript` · `Procedural Audio` · `Speculative Design` · `Interactive Fiction` · `Creative Coding`
+`JAVASCRIPT` · `PROCEDURAL AUDIO` · `SPECULATIVE DESIGN` · `INTERACTIVE FICTION` · `CREATIVE CODING`
 
 ---
 
-### [VOID OCULUS](https://github.com/zazieproductions/void-oculus)
+## `ZA/SYSTEM-002` — [VOID//OCULUS](https://github.com/zazieproductions/void-oculus)
 
-**An infinite spatial interface for nonlinear knowledge.**
+### Infinite spatial interface for nonlinear knowledge
 
-VOID OCULUS combines draggable information architecture, live node connections, data visualization, and generative interface systems inside an open visual canvas.
+VOID//OCULUS combines draggable information architecture, live node connections, data visualization, and generative interface systems inside an open visual canvas.
 
-The project investigates what a knowledge system might look like if it behaved less like a database and more like a dream, conspiracy wall, or continuously mutating nervous system.
+The project asks what a knowledge system might become if it behaved less like a database and more like a:
 
-`Spatial UI` · `Generative Interfaces` · `Node Systems` · `Data Visualization` · `Conceptual Art`
+`DREAM` · `CONSPIRACY WALL` · `MEMORY PALACE` · `MUTATING NERVOUS SYSTEM`
 
----
-
-### [INTERACTIVE HARSH NOISE GENERATOR](https://github.com/zazieproductions/interactive-harsh-noise-generator)
-
-**A browser-based instrument for constructing harsh noise walls.**
-
-The generator provides real-time control over layered noise, distortion, filtering, density, modulation, and recording, transforming the browser into an immediate experimental sound-performance environment.
-
-`TypeScript` · `Web Audio API` · `Noise Synthesis` · `Sound Design` · `Browser Instrument`
+`SPATIAL UI` · `GENERATIVE INTERFACES` · `NODE SYSTEMS` · `DATA VISUALIZATION` · `CONCEPTUAL ART`
 
 ---
 
-### [SYNTHESIS SIGNAL](https://github.com/zazieproductions/SYNTHESIS-SIGNAL)
+## `ZA/INSTRUMENT-001` — [INTERACTIVE HARSH NOISE GENERATOR](https://github.com/zazieproductions/interactive-harsh-noise-generator)
 
-**An audiovisual signal laboratory driven by uploaded sound.**
+### Browser instrument for constructing harsh noise walls
+
+A real-time sound environment for layering noise, distortion, filtering, density, modulation, and recording directly in the browser.
+
+The project transforms the browser into an immediate experimental performance instrument.
+
+`TYPESCRIPT` · `WEB AUDIO API` · `NOISE SYNTHESIS` · `SOUND DESIGN` · `BROWSER INSTRUMENT`
+
+---
+
+## `ZA/LAB-001` — [SYNTHESIS SIGNAL](https://github.com/zazieproductions/SYNTHESIS-SIGNAL)
+
+### Audiovisual signal laboratory driven by uploaded sound
 
 SYNTHESIS SIGNAL transforms audio into FFT-driven geometry, particle-field modulation, spectral displays, and real-time oscilloscope rendering.
 
-It imagines audio analysis not as a neutral measurement process, but as a visual and performative event.
+It treats audio analysis not as neutral measurement, but as a **visual, spatial, and performative event**.
 
-`Three.js` · `DSP` · `Spectral Analysis` · `Oscilloscope Rendering` · `Audiovisual Systems`
+`THREE.JS` · `DSP` · `SPECTRAL ANALYSIS` · `OSCILLOSCOPE RENDERING` · `AUDIOVISUAL SYSTEMS`
 
 ---
 
-## AREAS OF PRACTICE
+# SYSTEM INDEX
+
+| ID | System | Function | State |
+|---|---|---|---|
+| `ZA/AV-001` | Vortex AV Engine | Real-time audiovisual processing | Active prototype |
+| `ZA/ENGINE-001` | Contrapuntal Academic Nonsense Engine | Generative fictional scholarship | Active |
+| `ZA/ARCHIVE-001` | Interference Archive | Audiovisual narrative system | Released |
+| `ZA/SYSTEM-002` | VOID//OCULUS | Spatial knowledge interface | Active |
+| `ZA/INSTRUMENT-001` | Harsh Noise Generator | Browser noise instrument | Released |
+| `ZA/LAB-001` | Synthesis Signal | Audio-reactive signal visualization | Prototype |
+
+---
+
+# AREAS OF PRACTICE
 
 ```text
 BROWSER-BASED AUDIO INSTRUMENTS
@@ -88,52 +132,6 @@ SPECULATIVE SOFTWARE
 DIGITAL AND INTERACTIVE ART
 EXPERIMENTAL SOUND DESIGN
 CREATIVE CODING
-FICTIONAL ARCHIVES AND MEDIA SYSTEMS
-```
-
----
-
-## WORKING METHODS
-
-My projects frequently combine:
-
-* real-time audio analysis and synthesis;
-* Web Audio API signal processing;
-* Three.js and WebGL visual environments;
-* procedural text, image, and interface generation;
-* nonlinear information architecture;
-* fictional documentation and worldbuilding;
-* sound design informed by industrial, noise, ambient, and experimental music;
-* interfaces inspired by obsolete scientific equipment, media archaeology, surveillance terminals, modular synthesizers, and imagined operating systems.
-
-I am especially interested in technology that feels **overbuilt, haunted, bureaucratic, unstable, ritualistic, or accidentally sentient**.
-
----
-
-## CURRENT RESEARCH
-
-I’m currently developing projects around:
-
-* audio-reactive virtual instruments;
-* generative publishing systems;
-* speculative archives;
-* spatial knowledge interfaces;
-* procedural sound environments;
-* fictional scientific instrumentation;
-* browser-based tools for experimental musicians and audiovisual artists.
-
----
-
-## ELSEWHERE
-
-[Music and releases](https://zazieproductions.bandcamp.com)
-[Interactive projects and digital products](https://zazieproductions.itch.io)
-[Film-scoring and composition reel](https://play.reelcrafter.com/xUXGBP_5Sui1_2ve23fyLg)
-[Instagram](https://www.instagram.com/zazieproductionsofficial)
-[Complete links](https://linktr.ee/zazieproductions)
-
----
-
-<sub>
-Zazie Productions LLC · Experimental sound · Creative technology · Speculative systems
-</sub>
+FICTIONAL ARCHIVES
+MEDIA ARCHAEOLOGY
+NONLINEAR INFORMATION SYSTEMS
