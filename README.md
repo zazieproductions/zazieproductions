@@ -175,9 +175,17 @@ PARTICLE_SYSTEMS      NONLINEAR_INTERACTION
 
 > `AUDIO_REACTIVE_WEBGL_INSTRUMENT :: REAL_TIME_AV_ENVIRONMENT`
 
+[![VORTEX AV Engine](assets/screenshots/vortex-av-engine.png)](https://zazieproductions.github.io/vortex-av-engine/)
+
 VORTEX maps live frequency analysis onto deforming geometry, particle systems, waveform displays, and a speculative modular interface.
 
 It exists somewhere between a **visual synthesizer**, **scientific instrument**, and **fictional control surface**.
+
+<div align="center">
+
+[![Enter the Vortex](https://img.shields.io/badge/%3E_ENTER_THE_VORTEX-10272A?style=for-the-badge&labelColor=050505)](https://zazieproductions.github.io/vortex-av-engine/)
+
+</div>
 
 ![Three.js](https://img.shields.io/badge/THREE.JS-111111?style=flat-square&logo=threedotjs&logoColor=white&labelColor=050505)
 ![Web Audio API](https://img.shields.io/badge/WEB_AUDIO_API-24151C?style=flat-square&labelColor=050505)
@@ -192,6 +200,8 @@ It exists somewhere between a **visual synthesizer**, **scientific instrument**,
 ### [Open repository](https://github.com/zazieproductions/Contrapuntal-Academic-Nonsense-Engine)
 
 > `PROCEDURAL_PUBLISHING_SYSTEM :: FICTIONAL_MUSIC_SCHOLARSHIP`
+
+![Contrapuntal Academic Nonsense Engine](assets/screenshots/contrapuntal-engine.png)
 
 Inspired by automatic-paper generators, institutional language, and the strange authority of academic formatting, this engine produces invented music-theory papers through seeded grammar systems.
 
@@ -217,6 +227,8 @@ DOCUMENT_AUTHORITY .... SIMULATED
 
 > `GENERATIVE_AV_HORROR_INSTRUMENT :: RECOVERED_TRANSMISSION_TERMINAL`
 
+[![Interference Archive](assets/screenshots/interference-archive.png)](https://zazieproductions.github.io/interference-archive/)
+
 INTERFERENCE ARCHIVE produces evolving audio, corrupted visual signals, anomaly reports, fictional records, and unstable transmissions through a late-1990s archival interface.
 
 It is part browser artwork, part invented media archaeology, and part machine attempting to document something it cannot understand.
@@ -240,6 +252,8 @@ It is part browser artwork, part invented media archaeology, and part machine at
 ### [Open repository](https://github.com/zazieproductions/void-oculus)
 
 > `INFINITE_SPATIAL_INTERFACE :: NONLINEAR_KNOWLEDGE_SYSTEM`
+
+[![VOID//OCULUS](assets/screenshots/void-oculus.png)](https://zazieproductions.github.io/void-oculus/)
 
 VOID//OCULUS combines draggable information architecture, live node connections, data visualization, and generative interface systems inside an open visual canvas.
 
@@ -272,6 +286,8 @@ A MUTATING NERVOUS SYSTEM
 
 > `BROWSER_INSTRUMENT :: HARSH_NOISE_WALL_CONSTRUCTION_SYSTEM`
 
+![Interactive Harsh Noise Generator](assets/screenshots/harsh-noise-generator.png)
+
 A real-time sound environment for layering noise, distortion, filtering, density, modulation, and recording directly in the browser.
 
 The project turns the browser into an immediate experimental performance instrument.
@@ -289,6 +305,8 @@ The project turns the browser into an immediate experimental performance instrum
 ### [Open repository](https://github.com/zazieproductions/SYNTHESIS-SIGNAL)
 
 > `AUDIOVISUAL_SIGNAL_LABORATORY :: UPLOADED_SOUND_ANALYSIS`
+
+![SYNTHESIS SIGNAL](assets/screenshots/synthesis-signal.png)
 
 SYNTHESIS SIGNAL transforms audio into FFT-driven geometry, particle-field modulation, spectral displays, and real-time oscilloscope rendering.
 
