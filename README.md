@@ -255,6 +255,7 @@ A MUTATING NERVOUS SYSTEM
 <div align="center">
 
 [![Enter the Oculus](https://img.shields.io/badge/%3E_ENTER_THE_OCULUS-1A1733?style=for-the-badge&labelColor=050505)](https://zazieproductions.github.io/void-oculus/)
+[![Hackaday.io project page](https://img.shields.io/badge/%3E_HACKADAY.IO_PROJECT_PAGE-1A1733?style=for-the-badge&labelColor=050505)](https://hackaday.io/project/208033-voidoculus-spatial-knowledge-canvas)
 
 </div>
 
