@@ -303,6 +303,38 @@ It treats audio analysis not as neutral measurement, but as a **visual, spatial,
 
 ---
 
+## `ZA/LAB-002 :: SPECTRE_SIGNAL`
+
+### [Open repository](https://github.com/zazieproductions/spectre-signal)
+
+> `BROWSER_FORENSICS_WORKBENCH :: SPECTRAL_AND_LSB_ANALYSIS`
+
+SPECTRE-SIGNAL treats a small audio file like a specimen: waveform and oscilloscope, FFT bars, a waterfall spectrogram, hex and strings inspectors, an LSB bitplane extractor, a DTMF tone decoder, and filter comparison controls sit in one local workbench.
+
+The project asks what a file reveals when every layer is visible at once, and it says plainly what those layers cannot prove.
+
+<pre>
+WAVEFORM .............. TRACED
+SPECTRUM .............. RESOLVED
+BYTES ................. EXPOSED
+ATTRIBUTION ........... NOT ESTABLISHED
+</pre>
+
+<div align="center">
+
+[![Enter the Workbench](https://img.shields.io/badge/%3E_ENTER_THE_WORKBENCH-0B3B3C?style=for-the-badge&labelColor=050505)](https://zazieproductions.github.io/spectre-signal/)
+[![Hackaday.io project page](https://img.shields.io/badge/%3E_HACKADAY.IO_PROJECT_PAGE-0B3B3C?style=for-the-badge&labelColor=050505)](https://hackaday.io/project/208032-spectre-signal-audio-forensics-bench)
+
+</div>
+
+![Web Audio API](https://img.shields.io/badge/WEB_AUDIO_API-24151C?style=flat-square&labelColor=050505)
+![DSP](https://img.shields.io/badge/DSP-10272A?style=flat-square&labelColor=050505)
+![Spectral Analysis](https://img.shields.io/badge/SPECTRAL_ANALYSIS-22162E?style=flat-square&labelColor=050505)
+![Steganography](https://img.shields.io/badge/STEGANOGRAPHY-0B3B3C?style=flat-square&labelColor=050505)
+![Audio Forensics](https://img.shields.io/badge/AUDIO_FORENSICS-32151C?style=flat-square&labelColor=050505)
+
+---
+
 <div align="center">
 
 ## `// SYSTEM_INDEX`
@@ -317,6 +349,7 @@ It treats audio analysis not as neutral measurement, but as a **visual, spatial,
 | `ZA/SYSTEM-002` | **VOID//OCULUS** | Spatial knowledge interface | `ACTIVE` |
 | `ZA/INSTRUMENT-001` | **Harsh Noise Generator** | Browser noise instrument | `RELEASED` |
 | `ZA/LAB-001` | **Synthesis Signal** | Audio-reactive signal visualization | `PROTOTYPE` |
+| `ZA/LAB-002` | **SPECTRE-SIGNAL** | Browser audio forensics workbench | `ACTIVE` |
 
 ---
 
