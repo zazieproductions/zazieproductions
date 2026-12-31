@@ -291,7 +291,7 @@ The project turns the browser into an immediate experimental performance instrum
 
 > `AUDIOVISUAL_SIGNAL_LABORATORY :: UPLOADED_SOUND_ANALYSIS`
 
-SYNTHESIS SIGNAL transforms audio into FFT-driven geometry, particle-field modulation, spectral displays, and real-time oscilloscope rendering.
+SYNTHESIS-SIGNAL transforms audio into FFT-driven geometry, particle-field modulation, spectral displays, and real-time oscilloscope rendering.
 
 It treats audio analysis not as neutral measurement, but as a **visual, spatial, and performative event**.
 
@@ -347,8 +347,8 @@ ATTRIBUTION ........... NOT ESTABLISHED
 | `ZA/ENGINE-001` | **Contrapuntal Academic Nonsense Engine** | Generative fictional scholarship | `ACTIVE` |
 | `ZA/ARCHIVE-001` | **Interference Archive** | Audiovisual narrative system | `RELEASED` |
 | `ZA/SYSTEM-002` | **VOID//OCULUS** | Spatial knowledge interface | `ACTIVE` |
-| `ZA/INSTRUMENT-001` | **Harsh Noise Generator** | Browser noise instrument | `RELEASED` |
-| `ZA/LAB-001` | **Synthesis Signal** | Audio-reactive signal visualization | `PROTOTYPE` |
+| `ZA/INSTRUMENT-001` | **NOISE WALL** | Browser noise instrument | `RELEASED` |
+| `ZA/LAB-001` | **SYNTHESIS-SIGNAL** | Audio-reactive signal visualization | `PROTOTYPE` |
 | `ZA/LAB-002` | **SPECTRE-SIGNAL** | Browser audio forensics workbench | `ACTIVE` |
 
 ---
