@@ -267,7 +267,7 @@ A MUTATING NERVOUS SYSTEM
 
 ---
 
-## `ZA/INSTRUMENT-001 :: INTERACTIVE_HARSH_NOISE_GENERATOR`
+## `ZA/INSTRUMENT-001 :: NOISE_WALL`
 
 ### [Open repository](https://github.com/zazieproductions/interactive-harsh-noise-generator)
 
@@ -276,6 +276,13 @@ A MUTATING NERVOUS SYSTEM
 A real-time sound environment for layering noise, distortion, filtering, density, modulation, and recording directly in the browser.
 
 The project turns the browser into an immediate experimental performance instrument.
+
+<div align="center">
+
+[![Enter the Wall](https://img.shields.io/badge/%3E_ENTER_THE_WALL-32151C?style=for-the-badge&labelColor=050505)](https://zazieproductions.github.io/interactive-harsh-noise-generator/)
+[![Hackaday.io project page](https://img.shields.io/badge/%3E_HACKADAY.IO_PROJECT_PAGE-32151C?style=for-the-badge&labelColor=050505)](https://hackaday.io/project/208030-noise-wall-browser-harsh-noise-generator)
+
+</div>
 
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-151E2A?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=050505)
 ![Web Audio API](https://img.shields.io/badge/WEB_AUDIO_API-24151C?style=flat-square&labelColor=050505)
@@ -342,6 +349,70 @@ ATTRIBUTION ........... NOT ESTABLISHED
 
 ---
 
+## `ZA/LAB-003 :: GHOSTWIRE.EXE`
+
+### [Open repository](https://github.com/zazieproductions/GHOSTWIRE.EXE)
+
+> `ACOUSTIC_PRIVACY_RESEARCH :: CLIENT_SIDE_DSP_LABORATORY`
+
+GHOSTWIRE.EXE explores what a browser can infer from microphone audio: room tone, device traits, and patterns in a space. It runs with explicit consent, without speech transcription or raw audio capture.
+
+Five side-channel experiments and a synthetic signal bench show what the signal exposes, and what it cannot prove.
+
+<pre>
+MICROPHONE ............ OPTIONAL
+TRANSCRIPTION ......... NONE
+RAW_RECORDING ......... NONE
+INFERENCE ............. HEURISTIC
+</pre>
+
+<div align="center">
+
+[![Enter the Lab](https://img.shields.io/badge/%3E_ENTER_THE_LAB-0D3B2E?style=for-the-badge&labelColor=050505)](https://zazieproductions.github.io/GHOSTWIRE.EXE/)
+[![Hackaday.io project page](https://img.shields.io/badge/%3E_HACKADAY.IO_PROJECT_PAGE-0D3B2E?style=for-the-badge&labelColor=050505)](https://hackaday.io/project/208027-ghostwireexe-acoustic-privacy-lab)
+
+</div>
+
+![React](https://img.shields.io/badge/REACT_19-10272A?style=flat-square&logo=react&logoColor=61DAFB&labelColor=050505)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-151E2A?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=050505)
+![Acoustic Privacy](https://img.shields.io/badge/ACOUSTIC_PRIVACY-0D3B2E?style=flat-square&labelColor=050505)
+![Side-Channel Analysis](https://img.shields.io/badge/SIDE_CHANNEL_ANALYSIS-22162E?style=flat-square&labelColor=050505)
+![DSP](https://img.shields.io/badge/DSP-10251F?style=flat-square&labelColor=050505)
+
+---
+
+## `ZA/LAB-004 :: HEXROT.EXE`
+
+### [Open repository](https://github.com/zazieproductions/HEXROT.EXE)
+
+> `AUDIO_FORMAT_FUZZ_LAB :: DETERMINISTIC_MUTATION_AND_DECODER_TRIAGE`
+
+HEXROT.EXE is a local-first audio-format research workstation. It reads real WAV, FLAC, MP3, or AIFF files, records their byte structure, generates seeded malformed variants, and compares how allowlisted decoders respond inside a sandbox.
+
+A rejection, crash, or disagreement is an observation, not proof of a vulnerability. Every edit stays in a ledger you can replay.
+
+<pre>
+BYTES ................. INSPECTED
+VARIANTS .............. SEEDED
+DECODERS .............. SANDBOXED
+EVIDENCE .............. REPLAYABLE
+</pre>
+
+<div align="center">
+
+[![Open Browser Preview](https://img.shields.io/badge/%3E_OPEN_BROWSER_PREVIEW-0C2E3D?style=for-the-badge&labelColor=050505)](https://zazieproductions.github.io/HEXROT.EXE/)
+[![Hackaday.io project page](https://img.shields.io/badge/%3E_HACKADAY.IO_PROJECT_PAGE-0C2E3D?style=for-the-badge&labelColor=050505)](https://hackaday.io/project/208031-hexrotexe-audio-file-fuzz-lab)
+
+</div>
+
+![Python](https://img.shields.io/badge/PYTHON-28230D?style=flat-square&logo=python&logoColor=F7DF1E&labelColor=050505)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-151E2A?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=050505)
+![Fuzzing](https://img.shields.io/badge/FUZZING-22162E?style=flat-square&labelColor=050505)
+![Sandboxing](https://img.shields.io/badge/SANDBOXING-10272A?style=flat-square&labelColor=050505)
+![Audio Forensics](https://img.shields.io/badge/AUDIO_FORENSICS-32151C?style=flat-square&labelColor=050505)
+
+---
+
 <div align="center">
 
 ## `// SYSTEM_INDEX`
@@ -357,6 +428,8 @@ ATTRIBUTION ........... NOT ESTABLISHED
 | `ZA/INSTRUMENT-001` | **NOISE WALL** | Browser noise instrument | `RELEASED` |
 | `ZA/LAB-001` | **SYNTHESIS-SIGNAL** | Audio-reactive signal visualization | `PROTOTYPE` |
 | `ZA/LAB-002` | **SPECTRE-SIGNAL** | Browser audio forensics workbench | `ACTIVE` |
+| `ZA/LAB-003` | **GHOSTWIRE.EXE** | Acoustic privacy and side-channel lab | `ACTIVE` |
+| `ZA/LAB-004` | **HEXROT.EXE** | Audio-format fuzzing workbench | `PROTOTYPE` |
 
 ---
 
