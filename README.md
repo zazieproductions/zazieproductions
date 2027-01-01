@@ -267,7 +267,7 @@ A MUTATING NERVOUS SYSTEM
 
 ---
 
-## `ZA/INSTRUMENT-001 :: NOISE_WALL`
+## `ZA/INSTRUMENT-001 :: INTERACTIVE_HARSH_NOISE_GENERATOR`
 
 ### [Open repository](https://github.com/zazieproductions/interactive-harsh-noise-generator)
 
