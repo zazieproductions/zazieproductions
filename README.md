@@ -295,6 +295,13 @@ SYNTHESIS-SIGNAL transforms audio into FFT-driven geometry, particle-field modul
 
 It treats audio analysis not as neutral measurement, but as a **visual, spatial, and performative event**.
 
+<div align="center">
+
+[![Enter the Environment](https://img.shields.io/badge/%3E_ENTER_THE_ENVIRONMENT-22162E?style=for-the-badge&labelColor=050505)](https://zazieproductions.github.io/SYNTHESIS-SIGNAL/)
+[![Hackaday.io project page](https://img.shields.io/badge/%3E_HACKADAY.IO_PROJECT_PAGE-22162E?style=for-the-badge&labelColor=050505)](https://hackaday.io/project/208028-synthesis-signal-browser-audiovisual-instrument)
+
+</div>
+
 ![Three.js](https://img.shields.io/badge/THREE.JS-111111?style=flat-square&logo=threedotjs&logoColor=white&labelColor=050505)
 ![DSP](https://img.shields.io/badge/DSP-10272A?style=flat-square&labelColor=050505)
 ![Spectral Analysis](https://img.shields.io/badge/SPECTRAL_ANALYSIS-22162E?style=flat-square&labelColor=050505)
